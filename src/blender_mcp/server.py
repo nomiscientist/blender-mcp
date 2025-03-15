@@ -1,4 +1,5 @@
 # blender_mcp_server.py
+import utils.session
 from mcp.server.fastmcp import FastMCP, Context, Image
 import socket
 import json
